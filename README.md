@@ -1,6 +1,9 @@
 # HCI Data Serving
 
-![Data tables flowing into an analytics dashboard](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="Data tables flowing into an analytics dashboard">
+</picture>
 
 Dự án dbt phục vụ lớp phân tích và báo cáo. Mã nguồn tập trung vào khai báo nguồn, biến đổi SQL, mô hình báo cáo và kiểm thử dữ liệu.
 
